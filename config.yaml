@@ -1,0 +1,75 @@
+# YouTube Automation AI Agent Configuration
+
+# Content Generation Settings
+content_generation:
+  niche: "technology"  # Your channel niche
+  target_audience: "tech enthusiasts, developers"
+  tone: "informative and engaging"
+  video_length: "10-15 minutes"
+  posting_frequency: "3 times per week"
+  
+# Video Ideas Configuration
+video_ideas:
+  trending_topics: true
+  keyword_research: true
+  competitor_analysis: false
+  ideas_per_batch: 10
+  
+# Script Generation
+script_generation:
+  include_intro: true
+  include_outro: true
+  include_cta: true
+  hook_style: "question"  # question, statement, story
+  sections:
+    - introduction
+    - main_content
+    - examples
+    - conclusion
+    - call_to_action
+    
+# Thumbnail Generation
+thumbnail:
+  style: "modern"  # modern, minimalist, bold, professional
+  include_text: true
+  include_face: false
+  color_scheme: "vibrant"  # vibrant, pastel, dark, light
+  font_size: "large"
+  
+# SEO Optimization
+seo:
+  keyword_density: 0.02
+  tag_count: 15
+  description_length: 300
+  title_length: 60
+  include_hashtags: true
+  hashtag_count: 3
+  
+# Upload Settings
+upload:
+  default_category: 28  # Science & Technology
+  default_privacy: "private"  # public, private, unlisted
+  made_for_kids: false
+  enable_comments: true
+  enable_ratings: true
+  
+# Scheduling
+schedule:
+  enabled: true
+  days: ["Monday", "Wednesday", "Friday"]
+  time: "09:00"
+  timezone: "UTC"
+  
+# Analytics Tracking
+analytics:
+  track_views: true
+  track_engagement: true
+  track_subscribers: true
+  report_frequency: "weekly"
+  
+# Comment Management
+comments:
+  auto_reply: false
+  sentiment_analysis: true
+  filter_spam: true
+  pin_top_comment: false
